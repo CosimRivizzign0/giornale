@@ -1,0 +1,5 @@
+.claude/settings.local.json
+.claude/.cc-writes/
+Giornale/.obsidian/workspace.json
+Giornale/Uscite/audio/*.aiff
+.DS_Store

@@ -1,0 +1,17 @@
+{
+	"nodes":[
+		{"id":"5fc092c316ac791c","type":"text","text":"AI Versione 1","x":-300,"y":60,"width":140,"height":50},
+		{"id":"b6e85c45e644a261","type":"text","text":"AI Versione 2","x":-125,"y":60,"width":140,"height":50},
+		{"id":"fd42d068bc782115","type":"text","text":"AI Normativa","x":55,"y":60,"width":140,"height":50},
+		{"id":"98aa020337fe49c3","type":"text","text":"AI ADE","x":240,"y":60,"width":140,"height":50},
+		{"id":"c47d9ff0258986f9","type":"text","text":"AI Giornalista","x":-52,"y":-60,"width":155,"height":60},
+		{"id":"484ca850c378cb06","x":-76,"y":160,"width":203,"height":60,"type":"text","text":"OUTPUT GIORNALE"}
+	],
+	"edges":[
+		{"id":"fcfbdcff13c44b7f","fromNode":"c47d9ff0258986f9","fromSide":"bottom","toNode":"5fc092c316ac791c","toSide":"top"},
+		{"id":"788911076961e160","fromNode":"c47d9ff0258986f9","fromSide":"bottom","toNode":"b6e85c45e644a261","toSide":"top"},
+		{"id":"3f2c304b4bff6037","fromNode":"c47d9ff0258986f9","fromSide":"bottom","toNode":"fd42d068bc782115","toSide":"top"},
+		{"id":"fddc10c86c78ec57","fromNode":"c47d9ff0258986f9","fromSide":"bottom","toNode":"98aa020337fe49c3","toSide":"top"},
+		{"id":"0922f1933f014792","fromNode":"c47d9ff0258986f9","fromSide":"bottom","toNode":"484ca850c378cb06","toSide":"top"}
+	]
+}
